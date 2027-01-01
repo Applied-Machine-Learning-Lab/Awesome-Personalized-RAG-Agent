@@ -235,6 +235,7 @@ Beyond traditional RAG pipelines, we extend the scope to **Personalized LLM Agen
 |                       | Language models as zero-shot planners: Extracting actionable knowledge for embodied agents                        | Task planning in virtual environments                                | ICML 2022             | [Link](https://arxiv.org/pdf/2201.07207)                       | [Link](https://wenlong.page/language-planner/)              |
 |        MetaGPT        | Metagpt: Meta programming for multi-agent collaborative framework                                                 | Multi-agent collaboration for complex tasks                          | ICLR 2024             | [Link](https://arxiv.org/pdf/2308.00352)                       |                                                             |
 |       OKR-Agent       | Agents meet okr: An object and key results driven agent system with hierarchical self-collaboration and self-evaluation | Role-assigned agents solving creative tasks                          | arXiv 2023            | [Link](https://arxiv.org/pdf/2311.16542)                       | [Link](https://okr-agent.github.io/)                        |
+|         MixUA         | Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction                   | Lessons scoped per user, agent, or user-agent pair                   | arXiv 2026            | [Link](https://arxiv.org/abs/2611.10439)                       |                                                             |
 
 
 #### ✍️ 4.3 Generation 
